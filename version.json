@@ -1,0 +1,6 @@
+{
+  "versionCode": 1,
+  "versionName": "6.1.0",
+  "apkUrl": "",
+  "notes": "Baseline. Raise versionCode and set apkUrl to offer an update to every installed handset."
+}
